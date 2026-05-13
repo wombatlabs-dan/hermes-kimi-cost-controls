@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+._*
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python (in case verify.sh is later augmented with helper scripts)
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local user-specific Hermes configs that should NOT be committed
+# (the example file ships as config.yaml.example; never commit a real config.yaml)
+config.yaml
+prefill.json.local
+*.local
+*.bak
+*.bak-*
+
+# Logs (in case anyone copies journal output for debugging)
+*.log
